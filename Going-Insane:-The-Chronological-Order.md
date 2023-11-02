@@ -1,4 +1,4 @@
-# This is a list of my ([@TheShadowEevee](https://github.com/TheShadowEevee)) favorite commit messages and some context behind them chronologically listed. Most of these are my commits, as I was a bit lax on naming commits. 
+**This is a list of my ([@TheShadowEevee](https://github.com/TheShadowEevee)) favorite commit messages and some context behind them chronologically listed. Most of these are my commits, as I was a bit lax on naming.** 
 
 
 ## April 14th, 2023
